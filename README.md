@@ -1,4 +1,4 @@
 # apnadost
 this is my first repos
 <br>
-add -ajeet - aothor
+add -ajeet - author
